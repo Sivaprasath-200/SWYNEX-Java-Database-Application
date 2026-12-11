@@ -151,8 +151,3 @@ Run both unit tests and the live PostgreSQL CRUD integration test (requires conf
 ```
 
 ---
-
-## Submission Checklist
-
-- **GitHub Repository**: Push this project to a public repository named `SWYNEX-Java-Database-Application`.
-- **Project Explanation Post**: Share a public LinkedIn post mentioning `@SWYNEX Technologies` with screenshots/demo video of the CLI CRUD operations and hashtags `#SWYNEX` `#Internship`.
